@@ -1,0 +1,6 @@
+# sample crontab
+SHELL=/bin/sh
+
+*/15 9-17 * * 1-5 /usr/local/bin/report.sh
+30 2 * * sun /usr/local/bin/backup.sh
+@daily /usr/local/bin/cleanup.sh
